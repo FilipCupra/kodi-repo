@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.fifo" name="fifo repository" version="1.0.0" provider-name="fifo">
+    <extension point="xbmc.addon.repository" name="fifo repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/FilipCupra/kodi-repo/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/FilipCupra/kodi-repo/main/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/FilipCupra/kodi-repo/main/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="sk_SK">Repozitár doplnkov fifo</summary>
+        <summary lang="en_GB">fifo add-on repository</summary>
+        <description lang="sk_SK">Vlastné doplnky (Webshare) s automatickými aktualizáciami.</description>
+        <description lang="en_GB">Own add-ons (Webshare) with automatic updates.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+
+<addon id="plugin.video.webshare" name="Webshare" version="1.0.0" provider-name="Filip Cupra">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="sk_SK">Prehrávanie súborov z Webshare.cz</summary>
+        <summary lang="en_GB">Play files from Webshare.cz</summary>
+        <description lang="sk_SK">Prihlásenie vlastným Webshare účtom, vyhľadávanie a prehrávanie videí priamo v Kodi.</description>
+        <description lang="en_GB">Log in with your Webshare account, search and play videos in Kodi.</description>
+        <platform>all</platform>
+        <license>MIT</license>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+</addons>
